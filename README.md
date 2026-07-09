@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/thumbnail.jpeg" width="100%" alt="Modus">
+  <img src="https://modus.builders/thumbnail.jpeg" width="100%" alt="Modus">
 </p>
 
 
