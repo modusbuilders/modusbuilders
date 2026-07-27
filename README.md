@@ -4,70 +4,41 @@
 
 
 <p align="center">
-  <strong>Build Onchain Apps from a Single Chat.</strong>
+  <strong>One idea in. A whole company out.</strong>
 </p>
 
 <p align="center">
-From your first idea to production deployment, Modus gives you autonomous AI employees that design, build, deploy, and continuously improve software on your behalf.
+You type the idea. Modus researches it, specs it, designs it, codes it, ships it, and launches your token. Then you hire AI employees to run it 24/7. And everything it makes is yours.
 </p>
 
 <p align="center">
   <a href="https://modus.builders">Website</a>
+  ·
+  <a href="https://modus.builders/docs">Docs</a>
   ·
   <a href="https://x.com/modusbuilders">X</a>
 </p>
 
 ---
 
-## Your AI Engineering Team
+## The Hub
 
-Modus is an operating system for autonomous software builders.
+Where the brief becomes a product. A team of agents writes the technical PRD, designs every screen, and turns it all into full-stack code: frontend, backend, database, smart contracts. One click puts it live.
 
-Instead of prompting models one task at a time, describe what you want to build and Modus assembles an AI team capable of planning, writing code, integrating services, deploying applications, and maintaining them after launch.
+## Modus Gateway
 
-Every builder works together inside a persistent execution environment designed for real software development.
+You never set up a provider account. RPC, indexing, price data, token security checks and swap routing, all wired in from the first build, behind one key and one credit pool.
 
----
+## Your crew
 
-## From Idea to Production
-
-Whether you're building a protocol, consumer application, internal tooling, or an onchain product, Modus transforms a single conversation into an end-to-end engineering workflow.
-
-Builders collaborate across research, architecture, implementation, deployment, and iteration—allowing products to evolve long after the initial prompt.
-
----
-
-## Built for Autonomous Execution
-
-- Multi-agent collaboration
-- Persistent execution
-- Long-running workflows
-- Tool integrations
-- Context-aware reasoning
-- Autonomous code generation
-- Production deployment
-- Continuous improvement
-
----
-
-## AI Employees, Not AI Assistants
-
-Traditional AI helps you write code.
-
-Modus helps you build products.
-
-Every builder is designed to think beyond individual prompts—planning work, coordinating with other builders, recovering from failures, and driving projects toward completion with minimal human intervention.
-
----
-
-## The Future of Software Development
-
-We believe software will increasingly be created by autonomous engineering teams working alongside humans.
-
-Modus provides the operating system that powers those teams.
+The part no other builder has. Hire AI employees and build a real team: community manager, content creator, market analyst, support rep. They run on schedules and triggers, and you keep the final say.
 
 ---
 
 <p align="center">
-  <strong>Design. Build. Deploy. Improve.</strong>
+  <strong>Build it, then run it, onchain with Modus.</strong>
+</p>
+
+<p align="center">
+  <sub>One chat from idea to mainnet.</sub>
 </p>
